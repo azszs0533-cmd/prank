@@ -2,19 +2,28 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>مفاجأة</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>سناب</title>
 <style>
-body{margin:0;height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#000;color:#fff;font-family:Arial;text-align:center}
-h1{font-size:42px}
-p{font-size:20px;color:#ccc}
-button{font-size:20px;padding:14px 28px;border:0;border-radius:12px;background:#e11;color:#fff}
+body{margin:0;background:#000;overflow:hidden;font-family:sans-serif}
+#snap{width:100vw;height:100vh;object-fit:cover}
+#vid{display:none;width:100vw;height:100vh;object-fit:cover}
+.ad{display:none;position:fixed;background:#fff;color:#000;padding:15px;border-radius:12px;font-weight:bold;z-index:9;box-shadow:0 0 20px #000}
 </style>
 </head>
 <body>
-<h1>لا تضغط الزر 😏</h1>
-<p>جد، لا تضغطه</p>
-<button onclick="document.body.innerHTML='<h1>قلت لك لا تضغط 😂</h1><p>انتهى المقلب</p>'">اضغطني</button>
+<img id="snap" src="IMG_1034.png">
+<video id="vid" src="svq8-123725.mp4" loop playsinline></video>
+<div class="ad" style="top:10%;right:5%">🎁 ربحت آيفون! اضغط هنا</div>
+<div class="ad" style="top:40%;left:5%">⚠️ فيروس! اتصل الآن</div>
+<div class="ad" style="bottom:12%;right:8%">💰 اربح ١٠٠٠٠ ريال يوميا</div>
+<script>
+snap.onclick=()=>{
+snap.style.display='none';
+vid.style.display='block';
+vid.play();
+setTimeout(()=>document.querySelectorAll('.ad').forEach(a=>a.style.display='block'),2000);
+};
+</script>
 </body>
 </html>
-
